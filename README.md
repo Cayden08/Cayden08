@@ -21,4 +21,4 @@ Applied AI & Analytics student at Singapore Polytechnic (GPA 3.87/4.00), focused
 Generative AI: LLM APIs and prompt engineering
 
 ## Connect
-[LinkedIn](https://www.linkedin.com/in/caydensim)
+[Connect With Me!](https://www.linkedin.com/in/caydensim)
