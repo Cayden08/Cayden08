@@ -18,7 +18,13 @@ Applied AI & Analytics student at Singapore Polytechnic (GPA 3.87/4.00), focused
 **Visualisation:** Power BI, Tableau, Plotly, Matplotlib, Seaborn, Excel
 
 ## Currently learning
-Generative AI: LLM APIs and prompt engineering
+
+| Module | What I'm working on |
+|---|---|
+| **Generative AI with LLMs** | How Transformers work under the hood (built and tested a small character-level Transformer, including attention masking checks), and prompt engineering with the OpenAI API: building an assistant that returns structured JSON and comparing prompt versions against fixed test cases |
+| **Agile MLOps** | Delivering an ML project in a 4-person Scrum team: AWS RDS (MySQL) for data storage, MLflow for experiment tracking and Prefect for pipeline orchestration |
+| **Data Structures & Algorithms** | Stacks, linked lists and recursion in Python, and analysing time complexity |
+| **Advanced Mathematics 3** | Part of SP's Certificate in Advanced Mathematics, currently learning Polar Coordinates, Partial Derivatives and Multiple Integrals |
 
 ## Connect
 [Connect With Me!](https://www.linkedin.com/in/caydensim)
